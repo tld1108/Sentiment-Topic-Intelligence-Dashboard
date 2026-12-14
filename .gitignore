@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data artifacts (uncomment if you do not want to version the demo database)
+# data/voc_analytics.db
+# data/voc_analytics.db-shm
+# data/voc_analytics.db-wal
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Hugging Face cache
+.cache/
